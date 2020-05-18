@@ -1,5 +1,3 @@
-# Notes
-
 See also the [README file][] for basic information.
 
 [README file]: https://github.com/vx68k/redirect.js/blob/master/README.md
@@ -9,6 +7,6 @@ See also the [README file][] for basic information.
 
 [Gitter room]: https://gitter.im/vx68k/redirect.js
 
-## Motivation
+# Wiki contents
 
-The `redirect.js` script was first written to implement redirects on static-only web servers.
+  - [Motivation](Motivation).
