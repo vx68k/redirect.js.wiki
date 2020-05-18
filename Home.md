@@ -7,6 +7,6 @@ See also the [README file][] for basic information.
 
 [Gitter room]: https://gitter.im/vx68k/redirect.js
 
-# Wiki contents
+## Wiki contents
 
   - [Motivation](Motivation).
