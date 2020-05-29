@@ -9,7 +9,7 @@ See also the [README file][] for basic information.
 ## Status
 
 [![(npm)](https://img.shields.io/npm/v/redirect-script.svg)](https://www.npmjs.com/package/redirect-script)
-[![(Azure Pipelines)](https://dev.azure.com/kazssym/Browser%20Scripts/_apis/build/status/vx68k.redirect.js?branchName=master)](https://dev.azure.com/kazssym/Browser%20Scripts/_build/latest?definitionId=17&branchName=master)
+[![(Azure Pipelines: build status)](https://dev.azure.com/kazssym/Browser%20Scripts/_apis/build/status/vx68k.redirect.js?branchName=master)](https://dev.azure.com/kazssym/Browser%20Scripts/_build/latest?definitionId=17&branchName=master)
 
 ## Wiki contents
 
